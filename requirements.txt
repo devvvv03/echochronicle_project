@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+supabase
+anthropic
+openai
+pypdf
+python-docx
+pydantic
